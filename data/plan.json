@@ -6,7 +6,7 @@
       "note": "Long-run day: keep it light, near the end of the run",
       "exercises": [
         "Single-leg press",
-        "Hip abduction"
+        "Standing cable abduction"
       ]
     },
     "Tue": {
@@ -20,7 +20,7 @@
       "focus": "Hips",
       "exercises": [
         "Single-leg press",
-        "Hip abduction"
+        "Standing cable abduction"
       ]
     },
     "Thu": {
@@ -36,7 +36,7 @@
       "note": "Long-run day: keep it light, near the end of the run",
       "exercises": [
         "Single-leg press",
-        "Hip abduction"
+        "Standing cable abduction"
       ]
     },
     "Sat": {
@@ -76,12 +76,8 @@
       "targetReps": 5,
       "sets": 2,
       "step": 5,
-      "cue": "Sit all the way back. Slow, 1–2 s hold at the widest point",
-      "group": "Hips",
-      "next": {
-        "weight": 175,
-        "reason": "first week back after 10 days off"
-      }
+      "cue": "Seated machine (replaced by standing cable abduction from Nov 30). Sit all the way back, slow, 1–2 s hold",
+      "group": "Hips"
     },
     "Seated calf raise": {
       "sides": [
@@ -193,6 +189,17 @@
       "step": 5,
       "cue": "Prone machine. Watch the left knee",
       "group": "Hamstrings"
+    },
+    "Standing cable abduction": {
+      "sides": [
+        "L",
+        "R"
+      ],
+      "targetReps": 8,
+      "sets": 2,
+      "step": 5,
+      "group": "Hips",
+      "cue": "Ankle cuff on the far leg, stand tall holding the machine. Lift the leg out to the side without leaning or turning the toes up; 1 s hold at the top, slow return. Right leg first"
     }
   },
   "baselines": [
