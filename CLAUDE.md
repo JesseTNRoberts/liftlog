@@ -56,6 +56,7 @@ An exercise in `plan.json` can carry `"next": {"weight": 60, "reason": "knee cau
 - Nov 4: said lifting every day felt like overworking. If he's tired, offer a lighter day or a different muscle group rather than pushing the plan. He finds the Pallof press boring: at most once a week, on an ab day.
 - Single-leg press depth: stop at a 90° knee bend every time so numbers stay comparable. Abduction: sit all the way back (175 is near max that way).
 - Nov 19: sensation on the outside of the right knee (IT band area), not pain or soreness; it eased off while lifting. Ask about it before leg work and after long runs (Tellico ~20 mi Nov 21–22). If it turns into pain, ease leg work and keep hip abduction.
+- Nov 29: right leg now clearly weaker than left on single-leg press (couldn't reach 90° at 140; full depth at 120). He links it to his right-side symptoms when running and wants to fix the imbalance. Start each set with the right leg and give the right an extra set at a weight it can take to full depth. Foot slightly higher on the platform, pushing through the heel, stopped him rocking onto his toes. Outside of right knee still slightly tight, no pain.
 - Mobility: he won't get on the floor, so use standing stretches only. On voice, give one short instruction at a time; he times holds himself.
 
 - Calories on the page are a rough estimate: MET (5 for lifting, 2.3 for mobility) × body weight × minutes, from `plan.json` → `bodyweightLb` and `calories`. Missing minutes count as 10. Update `bodyweightLb` if he gives a new weight (Nov 3: 160 lb; Nov 7: 155 lb).

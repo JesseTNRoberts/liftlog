@@ -59,8 +59,15 @@
       "targetReps": 5,
       "sets": 2,
       "step": 10,
-      "cue": "Knee tracks over toes. Stop at 90° knee bend, hips and lower back stay on the pad",
-      "group": "Quads & glutes"
+      "cue": "Right leg first. Foot under the hip, a few inches off centre, high enough to push through heel and midfoot. Knee over toes, stop at 90°. Extra set for the right leg at a weight it can take to full depth",
+      "group": "Quads & glutes",
+      "next": {
+        "bySide": {
+          "L": 140,
+          "R": 120
+        },
+        "reason": "right leg weaker: build it at full 90° depth"
+      }
     },
     "Hip abduction": {
       "sides": [
@@ -70,7 +77,11 @@
       "sets": 2,
       "step": 5,
       "cue": "Sit all the way back. Slow, 1–2 s hold at the widest point",
-      "group": "Hips"
+      "group": "Hips",
+      "next": {
+        "weight": 175,
+        "reason": "first week back after 10 days off"
+      }
     },
     "Seated calf raise": {
       "sides": [
