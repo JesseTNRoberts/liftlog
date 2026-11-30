@@ -199,7 +199,14 @@
       "sets": 2,
       "step": 5,
       "group": "Hips",
-      "cue": "Ankle cuff on the far leg, stand tall holding the machine. Lift the leg out to the side without leaning or turning the toes up; 1 s hold at the top, slow return. Right leg first"
+      "cue": "Cable in front of the standing leg, cuff or D-handle stirrup across the midfoot. Stand tall, toes forward (not up), lift 15–20°, 1 s hold, slow return. Right leg first. Feel it high on the outside of the hip, not the front",
+      "next": {
+        "bySide": {
+          "L": 12.5,
+          "R": 7.5
+        },
+        "reason": "right glute med weaker; left felt easy at 7.5"
+      }
     }
   },
   "baselines": [
