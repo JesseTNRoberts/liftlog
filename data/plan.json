@@ -12,8 +12,8 @@
     "Tue": {
       "focus": "Calves & hamstrings",
       "exercises": [
-        "Calf extension",
-        "Lying hamstring curl"
+        "Single-leg calf extension",
+        "Single-leg hamstring curl"
       ]
     },
     "Wed": {
@@ -59,14 +59,14 @@
       "targetReps": 5,
       "sets": 2,
       "step": 10,
-      "cue": "Right leg first. Foot under the hip, a few inches off centre, high enough to push through heel and midfoot. Knee over toes, stop at 90°. Extra set for the right leg at a weight it can take to full depth",
+      "cue": "Right leg first. Foot under the hip, a few inches off centre, high enough to push through heel and midfoot. Knee over toes, stop at 90°. Extra set for the right leg at a weight it can take to full depth. Keep both hips and lower back flat on the pad and pull on the handles; if the right hip twists or hitches, go lighter or shallower until it stays square",
       "group": "Quads & glutes",
       "next": {
         "bySide": {
           "L": 140,
           "R": 120
         },
-        "reason": "right leg weaker: build it at full 90° depth"
+        "reason": "right: 120 to failure with the hip hitching; drop to 110 if it won't stay square"
       }
     },
     "Hip abduction": {
@@ -199,13 +199,43 @@
       "sets": 2,
       "step": 5,
       "group": "Hips",
-      "cue": "Cable in front of the standing leg, cuff or D-handle stirrup across the midfoot. Stand tall, toes forward (not up), lift 15–20°, 1 s hold, slow return. Right leg first. Feel it high on the outside of the hip, not the front",
+      "cue": "Cable in front of the standing leg, cuff or D-handle stirrup across the midfoot. Stand tall, toes forward or slightly down (not up), lift 15–20°, 1 s hold, slow return. Right leg first. Feel it high on the outside of the hip, not the front",
       "next": {
         "bySide": {
           "L": 12.5,
           "R": 7.5
         },
         "reason": "right glute med weaker; left felt easy at 7.5"
+      }
+    },
+    "Single-leg hamstring curl": {
+      "sides": [
+        "L",
+        "R"
+      ],
+      "targetReps": 8,
+      "sets": 2,
+      "step": 5,
+      "group": "Hamstrings",
+      "cue": "Lying curl, one leg at a time, right first. Watch the left knee",
+      "next": {
+        "weight": 50,
+        "reason": "40 × 8 had 5 left on both legs"
+      }
+    },
+    "Single-leg calf extension": {
+      "sides": [
+        "L",
+        "R"
+      ],
+      "targetReps": 5,
+      "sets": 2,
+      "step": 10,
+      "group": "Calves",
+      "cue": "One leg at a time, right first. Slow, pause at the top",
+      "next": {
+        "weight": 120,
+        "reason": "first single-leg session; two-leg was 260 × 8"
       }
     }
   },
