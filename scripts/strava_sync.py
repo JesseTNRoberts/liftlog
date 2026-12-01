@@ -10,6 +10,8 @@ Runs in GitHub Actions with three repo secrets:
   STRAVA_CLIENT_ID, STRAVA_CLIENT_SECRET, STRAVA_REFRESH_TOKEN
 First run (empty runs.csv) pulls the whole history; later runs fetch anything
 newer than the latest saved run, plus a 7-day overlap so edits get picked up.
+If runs.csv has no hikes yet (Hike was added to RUN_TYPES later), the next sync
+pulls the whole history once so older hikes get backfilled.
 """
 import csv, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -18,7 +20,8 @@ PATH = os.path.join(os.path.dirname(__file__), "..", "data", "runs.csv")
 FIELDS = ["date", "start", "name", "type", "distance_mi", "moving_min", "elapsed_min",
           "elev_ft", "avg_hr", "max_hr", "calories", "strava_id"]
 DETAIL_BUDGET = 35  # reads per sync incl. the list call; 24 hourly syncs stay under Strava's 1,000/day
-RUN_TYPES = {"Run", "TrailRun", "VirtualRun"}
+# Hikes count toward the year goal too (Jesse logs parts of trail weekends as hikes).
+RUN_TYPES = {"Run", "TrailRun", "VirtualRun", "Hike"}
 
 def post(url, data):
     req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode(), method="POST")
@@ -64,7 +67,7 @@ def main():
         with open(PATH, newline="") as f:
             rows = {r["strava_id"]: r for r in csv.DictReader(f)}
     after = 0
-    if rows:
+    if rows and any(r.get("type") == "Hike" for r in rows.values()):
         latest = max(r["date"] for r in rows.values())
         after = int((datetime.fromisoformat(latest).replace(tzinfo=timezone.utc) - timedelta(days=7)).timestamp())
     token = access_token()
