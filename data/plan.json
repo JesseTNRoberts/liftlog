@@ -106,10 +106,14 @@
       ],
       "targetReps": 8,
       "sets": 2,
-      "step": 5,
+      "step": 10,
       "start": "Find a weight for 8 hard reps",
       "cue": "Vertical, plate-loaded; base is 15 lb per arm (30 total), included in logged weight",
-      "group": "Chest"
+      "group": "Chest",
+      "next": {
+        "weight": 140,
+        "reason": "140 × 7 had 1 left; repeat until 8"
+      }
     },
     "Seated row": {
       "sides": [
