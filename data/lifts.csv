@@ -76,7 +76,7 @@ date,exercise,side,set,weight,reps,notes
 2026-11-29,Single-leg press,L,1,140,5,felt good
 2026-11-29,Single-leg press,R,1,140,5,"weaker than left, had to work"
 2026-11-29,Single-leg press,L,2,140,5,felt great
-2026-11-29,Single-leg press,R,2,140,5,"couldn't reach 90° depth"
+2026-11-29,Single-leg press,R,2,140,5,couldn't reach 90° depth
 2026-11-29,Single-leg press,L,3,120,5,
 2026-11-29,Single-leg press,R,3,120,5,"full depth, rocked onto toes"
 2026-11-29,Single-leg press,L,4,120,5,
@@ -86,11 +86,11 @@ date,exercise,side,set,weight,reps,notes
 2026-11-29,Hip abduction,both,1,160,5,"seated fully back, about 5 left"
 2026-11-29,Hip abduction,both,2,175,5,seated fully back
 2026-11-30,Standing cable abduction,R,1,12.5,5,"first set, too heavy; D-handle as stirrup (no ankle cuff)"
-2026-11-30,Standing cable abduction,R,2,7.5,8,"pull at the front of the hip (TFL); side order assumed"
-2026-11-30,Standing cable abduction,L,2,7.5,8,"felt easy; right glute med worked hard as standing leg"
+2026-11-30,Standing cable abduction,R,2,7.5,8,pull at the front of the hip (TFL); side order assumed
+2026-11-30,Standing cable abduction,L,2,7.5,8,felt easy; right glute med worked hard as standing leg
 2026-11-30,Standing cable abduction,R,3,7.5,8,"controlled, noticeably weaker"
 2026-11-30,Standing cable abduction,L,3,7.5,8,felt easy
-2026-12-01,Standing cable abduction,R,1,7.5,8,"toes forward; much less front-of-hip (TFL) pull"
+2026-12-01,Standing cable abduction,R,1,7.5,8,toes forward; much less front-of-hip (TFL) pull
 2026-12-01,Standing cable abduction,L,1,7.5,8,easier than right
 2026-12-01,Standing cable abduction,R,2,7.5,8,
 2026-12-01,Standing cable abduction,L,2,7.5,8,easier than right
@@ -107,10 +107,10 @@ date,exercise,side,set,weight,reps,notes
 2026-12-01,Single-leg press,L,2,120,5,
 2026-12-01,Single-leg press,R,3,120,5,"extra right-leg set, 0 left; hip rotates and hitches up on the right"
 2026-12-05,Standing cable abduction,R,1,7.5,8,"toes forward, glute squeeze"
-2026-12-05,Standing cable abduction,L,1,12.5,8,"felt it most in the right (standing) hip"
+2026-12-05,Standing cable abduction,L,1,12.5,8,felt it most in the right (standing) hip
 2026-12-05,Standing cable abduction,R,2,7.5,8,"toes forward, glute squeeze"
-2026-12-05,Standing cable abduction,L,2,12.5,8,"felt it most in the right (standing) hip"
-2026-12-05,Standing cable abduction,R,3,7.5,8,"extra right set; easier than Tuesday"
+2026-12-05,Standing cable abduction,L,2,12.5,8,felt it most in the right (standing) hip
+2026-12-05,Standing cable abduction,R,3,7.5,8,extra right set; easier than Tuesday
 2026-12-05,Standing cable abduction,R,4,7.5,8,extra right set
 2026-12-05,Single-leg press,R,1,120,5,hips square
 2026-12-05,Single-leg press,L,1,120,5,
@@ -118,13 +118,13 @@ date,exercise,side,set,weight,reps,notes
 2026-12-05,Single-leg press,L,2,120,5,
 2026-12-05,Chest press,both,1,140,7,"vertical, 55 a side, about 1 left"
 2026-12-05,Chest press,both,2,140,5,vertical
-2026-12-07,Standing cable abduction,R,1,7.5,8,"a lot left"
-2026-12-07,Standing cable abduction,L,1,12.5,8,
+2026-12-07,Standing cable abduction,R,1,7.5,8,a lot left
+2026-12-07,Standing cable abduction,L,1,7.5,8,
 2026-12-07,Standing cable abduction,R,2,12.5,8,"clean, about 4 left"
-2026-12-07,Standing cable abduction,L,2,12.5,8,left weight assumed
-2026-12-07,Standing cable abduction,R,3,17.5,8,"struggle, too heavy; reps approximate; fingertip on post for balance"
-2026-12-07,Standing cable abduction,R,4,12.5,8,
-2026-12-07,Standing cable abduction,L,3,12.5,8,
+2026-12-07,Standing cable abduction,L,2,12.5,8,
+2026-12-07,Standing cable abduction,R,3,17.5,8,struggle; fingertip on post for balance
+2026-12-07,Standing cable abduction,L,3,17.5,8,
+2026-12-07,Standing cable abduction,R,4,12.5,8,extra right set
 2026-12-07,Single-leg press,R,1,120,5,hips square
 2026-12-07,Single-leg press,L,1,120,5,
 2026-12-07,Single-leg press,R,2,120,5,hips square
