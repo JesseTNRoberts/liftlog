@@ -59,7 +59,7 @@
       "targetReps": 5,
       "sets": 2,
       "step": 10,
-      "cue": "Right leg first. Foot under the hip, a few inches off centre, high enough to push through heel and midfoot. Knee over toes, stop at 90°. Extra set for the right leg at a weight it can take to full depth. Keep both hips and lower back flat on the pad and pull on the handles; if the right hip twists or hitches, go lighter or shallower until it stays square",
+      "cue": "Squeeze the glute before every rep. Right leg first. Foot under the hip, a few inches off centre, high enough to push through heel and midfoot. Knee over toes, stop at 90°. Extra set for the right leg at a weight it can take to full depth. Keep both hips and lower back flat on the pad and pull on the handles; if the right hip twists or hitches, go lighter or shallower until it stays square",
       "group": "Quads & glutes",
       "next": {
         "bySide": {
@@ -206,10 +206,10 @@
       "cue": "Cable in front of the standing leg, cuff or D-handle stirrup across the midfoot. Stand tall, toes forward or slightly down (not up), lift 15–20°, 1 s hold, slow return. Right leg first. Feel it high on the outside of the hip, not the front",
       "next": {
         "bySide": {
-          "L": 12.5,
-          "R": 7.5
+          "L": 17.5,
+          "R": 12.5
         },
-        "reason": "right glute med weaker; left felt easy at 7.5"
+        "reason": "right clean at 12.5 (17.5 too heavy); left ready to go up"
       }
     },
     "Single-leg hamstring curl": {
