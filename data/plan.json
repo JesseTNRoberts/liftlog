@@ -5,6 +5,7 @@
       "focus": "Hips",
       "note": "Long-run day: keep it light, near the end of the run",
       "exercises": [
+        "Step-down",
         "Single-leg press",
         "Standing cable abduction"
       ]
@@ -12,13 +13,14 @@
     "Tue": {
       "focus": "Calves & hamstrings",
       "exercises": [
-        "Single-leg calf extension",
+        "Single-leg step calf raise",
         "Single-leg hamstring curl"
       ]
     },
     "Wed": {
       "focus": "Hips",
       "exercises": [
+        "Step-down",
         "Single-leg press",
         "Standing cable abduction"
       ]
@@ -35,6 +37,7 @@
       "focus": "Hips",
       "note": "Long-run day: keep it light, near the end of the run",
       "exercises": [
+        "Step-down",
         "Single-leg press",
         "Standing cable abduction"
       ]
@@ -111,8 +114,8 @@
       "cue": "Vertical, plate-loaded; base is 15 lb per arm (30 total), included in logged weight",
       "group": "Chest",
       "next": {
-        "weight": 140,
-        "reason": "140 × 7 had 1 left; repeat until 8"
+        "weight": 150,
+        "reason": "150 × 8 on Dec 8; repeat, go up if 8 is clean"
       }
     },
     "Seated row": {
@@ -221,11 +224,7 @@
       "sets": 2,
       "step": 5,
       "group": "Hamstrings",
-      "cue": "Lying curl, one leg at a time, right first. Watch the left knee",
-      "next": {
-        "weight": 50,
-        "reason": "40 × 8 had 5 left on both legs"
-      }
+      "cue": "For: hamstrings, which steady the knee. Lying curl, one leg at a time, right first. Hamstrings are balanced, so no extra right set. Feel: back of the thigh, not the lower back. Full curl, slow lowering"
     },
     "Single-leg calf extension": {
       "sides": [
@@ -236,11 +235,43 @@
       "sets": 2,
       "step": 10,
       "group": "Calves",
-      "cue": "One leg at a time, right first. Slow, pause at the top",
+      "cue": "Dropped Dec 8: couldn't get full range on the machine at a useful weight. Use single-leg step calf raises instead",
       "next": {
         "weight": 120,
         "reason": "first single-leg session; two-leg was 260 × 8"
       }
+    },
+    "Single-leg step calf raise": {
+      "sides": [
+        "L",
+        "R"
+      ],
+      "targetReps": 15,
+      "sets": 2,
+      "step": 10,
+      "group": "Calves",
+      "cue": "For: calf strength and spring for running. Stand on one foot on a step, heel hanging off. Lower slowly until you feel a deep calf stretch, rise all the way onto the ball of the foot, pause at both ends. Feel: burn in the calf. Full range beats weight; add a dumbbell once 15 is easy"
+    },
+    "Step-down": {
+      "sides": [
+        "L",
+        "R"
+      ],
+      "targetReps": 8,
+      "sets": 2,
+      "step": 10,
+      "group": "Hips",
+      "cue": "For: right glute med and knee control, like landing on a run. Whole foot on the box, other foot hanging off the front. 3 s down until the heel taps the floor, push back up through the heel. Feel: outside of the standing hip and glute, not the front of the knee. Hips level, knee toward the second toe. Bodyweight, then a dumbbell in the opposite hand. Right first, extra right set"
+    },
+    "Bench press": {
+      "sides": [
+        "both"
+      ],
+      "targetReps": 6,
+      "sets": 2,
+      "step": 10,
+      "group": "Chest",
+      "cue": "Barbell, weight includes the 45 lb bar. Lying flat and supported, so fine for his back"
     }
   },
   "baselines": [
